@@ -1,0 +1,104 @@
+
+/* learn-more style */
+.learn-more .section-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px 0;
+  }
+  
+  .learn-more .section-links ul li a {
+    text-decoration: none;
+    padding-right: 15px;
+    color: #06c;
+  }
+  .learn-more .section-links ul li a:hover {
+    color: black;
+  }
+  
+  .learn-more .section-links ul li a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f105";
+    padding-left: 10px;
+  }
+
+  /* second section style */
+
+.second-section {
+    height: 680px;
+    background-image: url(../images/home/iphone11-pro-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 65px 20px;
+    
+  }
+
+  /* third section styles */
+
+.third-section {
+    background-image: url(../images/home/iphone11-bg.jpg);
+    height: 680px;
+    background-size: cover;
+    background-position: center;
+    padding: 65px 20px;
+  }
+
+
+  /* fourth section */
+  .left-side {
+    height: 680px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 54px;
+  }
+  .fourth-section .left-side {
+    background-image: url(../images/home/watch-series-5.jpg);
+  }
+  
+  .right-side {
+    height: 680px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 54px;
+  }
+  
+  .fourth-section .right-side {
+    background-image: url(../images/home/apple-card.jpg);
+  }
+
+  /* fifth section styles */
+.fifth-section .left-side {
+    background-image: url(../images/home/apple-tv-background.jpg);
+  }
+
+  .fifth-section .left-side .watch a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f144";
+    padding-left: 15px;
+  }
+  .fifth-section .right-side {
+    background-image: url(../images/home/air-pods.jpg);
+    background-position: bottom;
+    background-size: initial;
+  }
+  .fifth-section .left-side .servant {
+    padding-block: 180px 200px;
+  }
+  
+  /* 6th section style */
+
+.sixth-section .left-side {
+    background-image: url(../images/home/macbook-pro.jpg);
+    background-position: bottom;
+    background-size: initial;
+  }
+
+  .sixth-section .right-side {
+    background-image: url(../images/home/new-ipad.jpg);
+    background-position: bottom;
+    background-size: initial;
+  }
+  
